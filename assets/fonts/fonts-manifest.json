@@ -1,0 +1,21 @@
+{
+  "fonts": [
+    {
+      "family": "Cormorant Garamond",
+      "role": "Display serif for luxury headings and titles",
+      "weights": [600, 700]
+    },
+    {
+      "family": "Inter",
+      "role": "Clean sans-serif for body copy, forms, and UI readability",
+      "weights": [400, 500, 600]
+    },
+    {
+      "family": "Oswald",
+      "role": "Condensed sporty display font for scoreboards, tags, counters, and rates",
+      "weights": [500, 600, 700]
+    }
+  ],
+  "maxGoogleFonts": 3,
+  "displayStrategy": "swap"
+}

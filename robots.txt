@@ -1,0 +1,30 @@
+# robots.txt for BREAKPOINT Snooker & Pool Club
+# Production-ready crawler rules
+
+User-agent: *
+Allow: /
+Allow: /pages/
+Allow: /assets/images/
+Allow: /assets/css/
+Allow: /assets/js/
+
+# Disallow private member & admin dashboard views from search indexing
+Disallow: /pages/dashboard.html
+Disallow: /pages/dashboard-book-table.html
+Disallow: /pages/dashboard-my-bookings.html
+Disallow: /pages/dashboard-hours-tracker.html
+Disallow: /pages/dashboard-membership.html
+Disallow: /pages/dashboard-tournaments.html
+Disallow: /pages/dashboard-messages.html
+Disallow: /pages/dashboard-profile.html
+Disallow: /pages/dashboard-settings.html
+Disallow: /pages/admin-dashboard.html
+Disallow: /pages/admin-bookings.html
+Disallow: /pages/admin-members.html
+Disallow: /pages/admin-tables.html
+Disallow: /pages/admin-tournaments.html
+Disallow: /pages/admin-reports.html
+Disallow: /pages/admin-settings.html
+Disallow: /pages/booking-confirmation.html
+
+Sitemap: https://breakpointclub.in/sitemap.xml

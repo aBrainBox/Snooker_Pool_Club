@@ -1,0 +1,111 @@
+/* ==========================================================================
+   BREAKPOINT SNOOKER & POOL CLUB — THEME OVERRIDES (dark-mode.css)
+   Section 3:
+   - Dark mode is the hero look (default).
+   - Light mode is a refined "Ivory and Baize" private heritage club theme.
+   - All colours mapped via CSS variables with WCAG 2.1 AA contrast compliance.
+   ========================================================================== */
+
+[data-theme="dark"] {
+  --baize-900: #04140D;
+  --baize-700: #0B3B26;
+  --baize-500: #14764A;
+  --brass-500: #C9A24A;
+  --brass-300: #E6C879;
+  --oxblood-600: #7A1426;
+  --ivory-100: #F5EFE0;
+  --charcoal-900: #0B0D0C;
+  --neon-accent: #2DFFA0;
+}
+
+[data-theme="light"] {
+  /* Section 3 Light Mode Palette Tokens ("Ivory and Baize") */
+  --baize-900: #E9F2EC;
+  --baize-700: #BFD9C9;
+  --baize-500: #14764A;
+  --brass-500: #A8812F;
+  --brass-300: #C9A24A;
+  --oxblood-600: #8E1B30;
+  --ivory-100: #1A1A17;
+  --charcoal-900: #F7F5EE;
+  --neon-accent: #0E9F63;
+
+  /* Light Mode Surface & Text Overrides (WCAG 2.1 AA High Contrast) */
+  --bg-primary: var(--baize-900);
+  --bg-secondary: var(--charcoal-900);
+  --bg-elevated: #FFFFFF;
+  --bg-card: rgba(255, 255, 255, 0.92);
+  --bg-card-hover: #FFFFFF;
+  --bg-glass: rgba(247, 245, 238, 0.88);
+  --bg-input: #FFFFFF;
+  --bg-overlay: rgba(26, 26, 23, 0.65);
+  --bg-spotlight: radial-gradient(circle at 50% 0%, rgba(191, 217, 201, 0.65) 0%, rgba(233, 242, 236, 0) 70%);
+  --bg-hero-gradient: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.22) 70%, rgba(0, 0, 0, 0.45) 100%);
+  --bg-banner-gradient: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.22) 70%, rgba(0, 0, 0, 0.45) 100%);
+  --bg-auth-overlay: linear-gradient(180deg, rgba(0, 0, 0, 0.15) 0%, rgba(0, 0, 0, 0.58) 100%);
+  --bg-baize-gradient: linear-gradient(135deg, var(--baize-900) 0%, var(--baize-700) 55%, var(--charcoal-900) 100%);
+  --bg-brass-gradient: linear-gradient(135deg, var(--brass-500) 0%, var(--brass-300) 50%, var(--brass-500) 100%);
+
+  --text-primary: var(--ivory-100);
+  --text-secondary: #333A35;
+  --text-muted: #566159;
+  --text-inverse: #FFFFFF;
+  --text-brass: #7B5B17;
+
+  --border-brass: rgba(168, 129, 47, 0.36);
+  --border-brass-strong: rgba(168, 129, 47, 0.78);
+  --border-subtle: rgba(26, 26, 23, 0.12);
+  --border-baize: rgba(20, 118, 74, 0.35);
+
+  --status-available: var(--neon-accent);
+  --status-available-bg: rgba(14, 159, 99, 0.14);
+  --status-occupied: var(--oxblood-600);
+  --status-occupied-bg: rgba(142, 27, 48, 0.12);
+
+  --shadow-sm: 0 4px 12px rgba(11, 59, 38, 0.08);
+  --shadow-md: 0 12px 28px rgba(11, 59, 38, 0.12);
+  --shadow-lg: 0 22px 48px rgba(11, 59, 38, 0.18);
+  --shadow-brass: 0 4px 18px rgba(168, 129, 47, 0.22);
+  --shadow-neon: 0 0 12px rgba(14, 159, 99, 0.35);
+  --card-glare-color: rgba(201, 162, 74, 0.18);
+  --chalk-puff-color: rgba(20, 118, 74, 0.14);
+}
+
+[data-theme="light"] .hero-a-content,
+[data-theme="light"] .page-banner-content,
+[data-theme="light"] .auth-photo-caption {
+  color: #F5EFE0;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9), 0 1px 4px rgba(0, 0, 0, 0.85);
+}
+
+[data-theme="light"] .hero-a-content h1,
+[data-theme="light"] .page-banner-content h1,
+[data-theme="light"] .auth-photo-caption h2 {
+  color: #FFFFFF;
+}
+
+[data-theme="light"] .hero-a-content .section-lead,
+[data-theme="light"] .page-banner-content .section-lead,
+[data-theme="light"] .auth-photo-caption .sub-text,
+[data-theme="light"] .page-banner-content .breadcrumb,
+[data-theme="light"] .page-banner-content .breadcrumb a {
+  color: #F5EFE0;
+}
+
+[data-theme="light"] .hero-a-content .eyebrow-tag,
+[data-theme="light"] .page-banner-content .eyebrow-tag,
+[data-theme="light"] .auth-photo-caption .eyebrow-tag {
+  color: #E6C879;
+  background: rgba(0, 0, 0, 0.52);
+  border-color: rgba(230, 200, 121, 0.55);
+}
+
+[data-theme="light"] .hero-a-content .btn-secondary {
+  color: #FFFFFF;
+  background: rgba(0, 0, 0, 0.52);
+  border-color: #E6C879;
+}
+
+[data-theme="light"] .hero-a-content .btn-secondary:hover {
+  background: rgba(0, 0, 0, 0.72);
+}

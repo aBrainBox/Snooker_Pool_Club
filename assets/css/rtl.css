@@ -1,0 +1,60 @@
+/* ==========================================================================
+   BREAKPOINT SNOOKER & POOL CLUB — FULL RTL SUPPORT (rtl.css)
+   Activated when <html dir="rtl"> is toggled.
+   Mirrors directional layouts, drawers, timelines, icons, and text alignment.
+   ========================================================================== */
+
+[dir="rtl"] {
+  direction: rtl;
+  text-align: right;
+}
+
+/* Preserve strict centre-alignment on all cards in RTL mode */
+[dir="rtl"] .club-card,
+[dir="rtl"] .club-card > *,
+[dir="rtl"] .section-header,
+[dir="rtl"] .page-banner-content,
+[dir="rtl"] .hero-a-content {
+  text-align: center;
+}
+
+[dir="rtl"] .club-table {
+  text-align: right;
+}
+
+[dir="rtl"] .form-group,
+[dir="rtl"] .accordion-trigger {
+  text-align: right;
+}
+
+/* Mirror mobile drawer slide direction */
+[dir="rtl"] .mobile-drawer {
+  transform: translateX(-100%);
+}
+
+[dir="rtl"] .mobile-drawer.is-open {
+  transform: translateX(0);
+}
+
+/* Mirror directional arrows and chevrons */
+[dir="rtl"] .icon-mirror-rtl {
+  transform: scaleX(-1);
+}
+
+/* Mirror ticker scroll direction */
+[dir="rtl"] .ticker-track {
+  animation-direction: reverse;
+}
+
+/* Keep mobile & tablet strict centre alignment in RTL */
+@media (max-width: 1023.98px) {
+  [dir="rtl"] .eyebrow-tag,
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] h4,
+  [dir="rtl"] .hero-b-copy,
+  [dir="rtl"] .footer-col {
+    text-align: center !important;
+  }
+}

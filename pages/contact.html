@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- TODO: customise page title, meta description and brand name below -->
+  <title>Contact Concierge & Directions | BAIZE Snooker Club</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
+  <meta name="description" content="Contact BAIZE Snooker & Pool Club in Ballard Estate, Mumbai: concierge form, phone, WhatsApp, styled map placeholder, and valet parking directions. Reserv">
+  <link rel="canonical" href="https://breakpointclub.in/pages/contact.html">
+
+  <!-- Open Graph / Twitter Card (Strictly local relative image path) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BAIZE Cue Club">
+  <meta property="og:title" content="Contact Concierge & Directions | BAIZE Snooker Club">
+  <meta property="og:description" content="Contact BAIZE Snooker & Pool Club in Ballard Estate, Mumbai: concierge form, phone, WhatsApp, styled map placeholder, and valet parking directions. Reserv">
+  <meta property="og:url" content="https://breakpointclub.in/pages/contact.html">
+  <meta property="og:image" content="../assets/images/about/banner-contact-concierge.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Concierge & Directions | BAIZE Snooker Club">
+  <meta name="twitter:description" content="Contact BAIZE Snooker & Pool Club in Ballard Estate, Mumbai: concierge form, phone, WhatsApp, styled map placeholder, and valet parking directions. Reserv">
+  <meta name="twitter:image" content="../assets/images/about/banner-contact-concierge.webp">
+
+  <!-- Early Theme & RTL Hydration (Prevents Flash of Unstyled Theme) -->
+  <script>
+    (function() {
+      try {
+        var t = localStorage.getItem('bp_theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) t = 'light';
+        if (t) document.documentElement.setAttribute('data-theme', t);
+        var d = localStorage.getItem('bp_dir');
+        if (d) document.documentElement.setAttribute('dir', d);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts (Max 3: Cormorant Garamond, Inter, Oswald) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&amp;family=Inter:wght@400;500;600&amp;family=Oswald:wght@500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Local Stylesheets -->
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl.css">
+</head>
+<body>
+  <!-- WCAG 2.1 AA Skip to Main Content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ==================== GLOBAL HEADER & STICKY NAVIGATION ==================== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <!-- Brand Identity (Keep in one place for easy replacement) -->
+      <!-- TODO: customise club brand name & monogram here -->
+      <a href="index.html" class="brand-logo" aria-label="BAIZE Cue Club Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4"/><path d="M20 20 4 4"/><polygon points="12 2 15 6 9 6"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">BAIZE</span>
+          <span class="brand-sub">Cue Club</span>
+        </span>
+      </a>
+
+      <!-- Primary Desktop Navigation -->
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link" aria-haspopup="true">
+              <span>Home</span>
+              <i data-lucide="chevron-down" data-size="15"></i>
+            </a>
+            <ul class="nav-dropdown" aria-label="Home Variations">
+              <li><a href="index.html" class="dropdown-link"><span>Home 1 — Cinematic Night</span></a></li>
+              <li><a href="home-2.html" class="dropdown-link"><span>Home 2 — Editorial Split</span></a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+          <li class="nav-item"><a href="tournaments.html" class="nav-link">Tournaments</a></li>
+          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+          <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
+          <li class="nav-item"><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+          <li class="nav-item"><a href="book-now.html" class="nav-link">Book Now</a></li>
+        </ul>
+      </nav>
+
+      <!-- Header Controls: Theme Toggle, RTL Toggle, Auth Buttons, Hamburger -->
+      <div class="header-actions">
+        <button type="button" class="icon-toggle" data-theme-toggle aria-label="Toggle Dark or Light Mode">
+          <i data-lucide="sun" data-size="18"></i>
+        </button>
+        <button type="button" class="icon-toggle" data-rtl-toggle aria-label="Toggle Right-to-Left Layout" aria-pressed="false">
+          RTL
+        </button>
+        <div class="header-cta-group">
+          <a href="login.html" class="btn btn-ghost">Login</a>
+          <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
+        </div>
+        <button type="button" class="icon-toggle menu-toggle" data-drawer-open aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <i data-lucide="menu" data-size="22"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile & Tablet Off-Canvas Navigation Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
+    <div style="display:flex;align-items:center;justify-content:space-between;">
+      <span class="brand-name" style="font-family:var(--font-display);font-size:1.25rem;">BAIZE</span>
+      <button type="button" class="icon-toggle" data-drawer-close aria-label="Close Navigation Menu">
+        <i data-lucide="x" data-size="20"></i>
+      </button>
+    </div>
+    <nav aria-label="Mobile Menu Links">
+      <ul class="mobile-nav-list">
+        <li><a href="index.html" class="mobile-nav-link">Home 1 — Cinematic Club Night</a></li>
+        <li><a href="home-2.html" class="mobile-nav-link">Home 2 — Editorial Split Club</a></li>
+        <li><a href="about.html" class="mobile-nav-link">About</a></li>
+        <li><a href="services.html" class="mobile-nav-link">Services</a></li>
+        <li><a href="tournaments.html" class="mobile-nav-link">Tournaments</a></li>
+        <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
+        <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
+        <li><a href="contact.html" class="mobile-nav-link active" aria-current="page">Contact</a></li>
+        <li><a href="book-now.html" class="mobile-nav-link">Book Now</a></li>
+        <li><a href="blog.html" class="mobile-nav-link">Club Journal (Blog)</a></li>
+        <li><a href="dashboard.html" class="mobile-nav-link">Member Dashboard</a></li>
+      </ul>
+    </nav>
+    <div class="btn-group">
+      <a href="login.html" class="btn btn-ghost">Login</a>
+      <a href="signup.html" class="btn btn-primary">Join the Club</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- ==================== PAGE TITLE BANNER (Unique Image Per Page) ==================== -->
+    <section class="page-banner" aria-labelledby="page-main-heading">
+      <div class="page-banner-bg">
+        <img src="../assets/images/about/banner-contact-concierge.webp" alt="Private reception and concierge view overlooking the main hall" width="1280" height="480" loading="eager">
+      </div>
+      <div class="page-banner-overlay" aria-hidden="true"></div>
+      <div class="container page-banner-content">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <span class="eyebrow-tag"><i data-lucide="sparkles" data-size="14"></i> Ballard Estate Sanctuary &bull; Concierge Desk</span>
+        <h1 id="page-main-heading" class="cue-underline">Speak with Our Club Concierge</h1>
+        <p class="section-lead">Reach out for private suite inquiries, membership interviews, corporate derby bookings, or directions.</p>
+      </div>
+    </section>
+    <!-- ==================== SECTION 1: DIRECT CONTACT CHANNELS & FORM ==================== -->
+    <section class="section-pad" aria-labelledby="contact-channels-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow-tag"><i data-lucide="phone" data-size="14"></i> Direct Lines</span>
+          <h2 id="contact-channels-heading" class="cue-underline">Sanctuary Coordinates</h2>
+        </div>
+
+        <div class="grid-3" style="margin-block-end:var(--space-6);">
+          <article class="club-card" data-tilt>
+            <div class="card-icon"><i data-lucide="map-pin" data-size="24"></i></div>
+            <div class="card-body">
+              <span class="card-tag">Heritage Address</span>
+              <h3 class="card-title">Ballard Estate Flagship</h3>
+              <p class="card-text">Level 3, Neville Heritage House, Currimbhoy Road, Ballard Estate, Fort, Mumbai 400001</p>
+            </div>
+          </article>
+
+          <article class="club-card" data-tilt>
+            <div class="card-icon"><i data-lucide="phone" data-size="24"></i></div>
+            <div class="card-body">
+              <span class="card-tag">Voice &amp; WhatsApp</span>
+              <h3 class="card-title">Floor Concierge Desk</h3>
+              <p class="card-text">Landline: +91 22 4982 1147<br>WhatsApp Concierge: +91 98201 11470</p>
+            </div>
+          </article>
+
+          <article class="club-card" data-tilt>
+            <div class="card-icon"><i data-lucide="mail" data-size="24"></i></div>
+            <div class="card-body">
+              <span class="card-tag">Electronic Mail</span>
+              <h3 class="card-title">Department Desks</h3>
+              <p class="card-text">Concierge: concierge@baizeclub.in<br>Tournaments: referee@baizeclub.in</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <!-- Formspree / Netlify Forms Compatible Contact Form -->
+          <article class="club-card" data-tilt>
+            <div class="card-icon"><i data-lucide="message-square" data-size="24"></i></div>
+            <div class="card-body">
+              <span class="card-tag">Direct Dispatch</span>
+              <h3 class="card-title">Send a Message to the Steward</h3>
+              <!-- TODO: Connect Formspree action URL or add data-netlify="true" attribute below -->
+              <form data-validate-form name="breakpoint-contact" action="#" method="post" style="width:100%;" novalidate>
+                <div class="form-group">
+                  <label for="cnt-name" class="form-label">Full Name *</label>
+                  <input type="text" id="cnt-name" name="name" class="form-control" placeholder="e.g. Siddharth Nair" required data-error-msg="Please enter your full name.">
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="cnt-email" class="form-label">Email Address *</label>
+                  <input type="email" id="cnt-email" name="email" class="form-control" placeholder="siddharth@firm.in" required data-error-msg="Please enter a valid email address.">
+                  <span class="form-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="cnt-topic" class="form-label">Inquiry Category</label>
+                  <select id="cnt-topic" name="topic" class="form-control">
+                    <option value="membership">Private Membership Interview</option>
+                    <option value="corporate">Corporate Derby / Private Suite Hire</option>
+                    <option value="coaching">WPBSA Coaching Assessment</option>
+                    <option value="general">General Concierge Question</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="cnt-message" class="form-label">Your Message *</label>
+                  <textarea id="cnt-message" name="message" class="form-control" rows="4" placeholder="How may our stewards assist you?" required data-error-msg="Please enter your message."></textarea>
+                  <span class="form-error"></span>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;">Dispatch Message</button>
+                <div class="form-feedback" role="status">Message received by our Floor Concierge. We will reply shortly.</div>
+              </form>
+            </div>
+          </article>
+
+          <!-- Styled Google Maps API Placeholder & Valet Parking Guide -->
+          <article class="club-card" data-tilt>
+            <div class="card-icon"><i data-lucide="compass" data-size="24"></i></div>
+            <div class="card-body">
+              <span class="card-tag">Arrival &amp; Valet Guide</span>
+              <h3 class="card-title">Map &amp; Parking Instructions</h3>
+              <!-- TODO: Google Maps API Placeholder — Insert Google Maps JS SDK key and mount container below -->
+              <div id="google-maps-placeholder" style="width:100%;padding:var(--space-4);border-radius:var(--radius-md);border:1px solid var(--brass-500);background:var(--bg-baize-gradient);margin-block:var(--space-2);">
+                <p style="font-family:var(--font-sport);color:var(--text-brass);letter-spacing:0.1em;">[ INTERACTIVE MAP VIEW &bull; 18.9362&deg; N, 72.8381&deg; E ]</p>
+                <p style="font-size:0.88rem;color:var(--text-secondary);margin-block-start:6px;">Neville Heritage House, Beside Grand Hotel, Ballard Estate, Mumbai 400001</p>
+              </div>
+              <ul class="card-list">
+                <li><strong>By Car / Valet:</strong> Pull into the Neville House stone porte-coch&egrave;re; our uniformed valet team operates covered basement bays with 22kW EV chargers.</li>
+                <li><strong>By Harbour / Central Rail:</strong> 6 minutes from Chhatrapati Shivaji Maharaj Terminus (CSMT) East Exit.</li>
+                <li><strong>Private Lift Access:</strong> Take the brass heritage elevator in the North Lobby directly to Level 3.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== GLOBAL FOOTER ==================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4"/><path d="M20 20 4 4"/><polygon points="12 2 15 6 9 6"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">BAIZE</span>
+              <span class="brand-sub">Cue Club</span>
+            </span>
+          </a>
+          <p class="sub-text" style="font-size:0.92rem;">
+            Mumbai&rsquo;s premier private cue sanctuary featuring 12 thermostatically heated championship tables, WPBSA coaching, and artisanal speakeasy hospitality.
+          </p>
+          <div class="live-availability-chip">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span data-live-tables>7 of 12 Tables Free Now</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-title">Club Navigation</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home 1 — Cinematic Night</a></li>
+            <li><a href="home-2.html">Home 2 — Editorial Split</a></li>
+            <li><a href="book-now.html">Reserve a Table</a></li>
+            <li><a href="services.html">Tables &amp; Pro-Shop</a></li>
+            <li><a href="pricing.html">Rates &amp; Memberships</a></li>
+            <li><a href="tournaments.html">Tournaments &amp; Brackets</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-title">Members &amp; Editorial</h2>
+          <ul class="footer-links">
+            <li><a href="dashboard.html">Member Portal Dashboard</a></li>
+            <li><a href="admin-dashboard.html">Floor Admin Console</a></li>
+            <li><a href="gallery.html">Club Photo Archive</a></li>
+            <li><a href="blog.html">The Baize Journal (Blog)</a></li>
+            <li><a href="coming-soon.html">Bandra West Wing (New)</a></li>
+            <li><a href="about.html">Heritage &amp; Craftsmanship</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h2 class="footer-title">Sanctuary Location</h2>
+          <p style="font-size:0.92rem;color:var(--text-secondary);">
+            Level 3, Neville Heritage House, Ballard Estate, Fort, Mumbai 400001, Maharashtra
+          </p>
+          <p style="font-family:var(--font-sport);color:var(--text-brass);font-size:0.95rem;">
+            Concierge: +91 22 4982 1147
+          </p>
+          <ul class="footer-links">
+            <li><a href="contact.html">Directions &amp; Valet Guide</a></li>
+            <li><a href="terms.html">Club Rules &amp; Terms</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 BAIZE Cue Club Pvt. Ltd. All rights reserved.</p>
+        <p>Crafted to WPBSA Championship Specifications &bull; WCAG 2.1 AA Accessible</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Booking Bar & Back-to-Top Button -->
+  <div class="mobile-sticky-bar">
+    <a href="book-now.html" class="btn btn-primary">Book a Table Now</a>
+  </div>
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
+    <i data-lucide="arrow-up" data-size="20"></i>
+  </button>
+
+  <!-- Local Bundled Scripts (Zero External CDN Calls) -->
+  <script src="../assets/js/plugins/lucide-icons.js"></script>
+  <script src="../assets/js/plugins/charts-lite.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
