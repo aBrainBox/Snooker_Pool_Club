@@ -18,6 +18,7 @@
    */
   function initDashboardShell() {
     const shell = document.querySelector('.dashboard-shell');
+    const sidebar = document.querySelector('.dashboard-sidebar');
     const collapseBtn = document.getElementById('sidebar-collapse-btn');
     if (shell && collapseBtn) {
       const saved = localStorage.getItem('bp_sidebar_collapsed') === 'true';
@@ -28,6 +29,68 @@
         shell.classList.toggle('sidebar-collapsed', next);
         localStorage.setItem('bp_sidebar_collapsed', String(next));
       });
+    }
+
+    if (sidebar) {
+      const headerRow = sidebar.querySelector(':scope > div:first-child > div:first-child');
+      if (headerRow && !headerRow.querySelector('.dash-navbar-actions')) {
+        const menuIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
+        const closeIcon = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+
+        const actionsWrap = document.createElement('div');
+        actionsWrap.className = 'dash-navbar-actions';
+
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'icon-toggle dash-mobile-menu-btn';
+        btn.setAttribute('aria-label', 'Toggle Dashboard Menu');
+        btn.setAttribute('aria-expanded', 'false');
+        btn.innerHTML = menuIcon;
+        actionsWrap.appendChild(btn);
+        headerRow.appendChild(actionsWrap);
+
+        btn.addEventListener('click', () => {
+          const isOpen = sidebar.classList.toggle('is-mobile-open');
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          btn.innerHTML = isOpen ? closeIcon : menuIcon;
+        });
+
+        // Keep Theme + RTL inside the side menu (.dashboard-sidebar) at all widths,
+        // and place Bell in the sticky navbar on <1024px or .dashboard-topbar on >=1024px.
+        const topbarActions = document.querySelector('.dashboard-topbar > div:last-child');
+        const footerBlock = sidebar.querySelector(':scope > div:last-child');
+        if (topbarActions) {
+          const themeBtn = topbarActions.querySelector('[data-theme-toggle]');
+          const rtlBtn = topbarActions.querySelector('[data-rtl-toggle]');
+          const bellLink = topbarActions.querySelector('a[aria-label="Notifications"]');
+          const firstTopbarChild = topbarActions.firstChild;
+
+          let menuControls = sidebar.querySelector('.dash-menu-controls');
+          if (!menuControls && footerBlock && (themeBtn || rtlBtn)) {
+            menuControls = document.createElement('div');
+            menuControls.className = 'dash-menu-controls';
+            if (themeBtn) menuControls.appendChild(themeBtn);
+            if (rtlBtn) menuControls.appendChild(rtlBtn);
+            footerBlock.insertBefore(menuControls, footerBlock.firstChild);
+          }
+
+          const mq = window.matchMedia('(max-width: 1023.98px)');
+          function placeBell(isMobile) {
+            if (!bellLink) return;
+            if (isMobile) {
+              actionsWrap.insertBefore(bellLink, btn);
+            } else {
+              topbarActions.insertBefore(bellLink, firstTopbarChild);
+            }
+          }
+          placeBell(mq.matches);
+          if (mq.addEventListener) {
+            mq.addEventListener('change', (e) => placeBell(e.matches));
+          } else if (mq.addListener) {
+            mq.addListener((e) => placeBell(e.matches));
+          }
+        }
+      }
     }
   }
 

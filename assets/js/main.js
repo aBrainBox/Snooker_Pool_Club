@@ -154,6 +154,15 @@
     closeBtns.forEach((btn) => btn.addEventListener('click', () => toggleDrawer(false)));
     if (backdrop) backdrop.addEventListener('click', () => toggleDrawer(false));
 
+    document.querySelectorAll('[data-mobile-dropdown]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const group = btn.closest('.mobile-nav-group');
+        if (!group) return;
+        const isOpen = group.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    });
+
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         toggleDrawer(false);

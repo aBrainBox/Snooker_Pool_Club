@@ -49,6 +49,15 @@
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
   <main id="main-content">
+    <div class="auth-top-controls" aria-label="Display Controls">
+      <button type="button" class="icon-toggle" data-theme-toggle aria-label="Toggle Dark or Light Mode">
+        <i data-lucide="sun" data-size="18"></i>
+      </button>
+      <button type="button" class="icon-toggle" data-rtl-toggle aria-label="Toggle Right-to-Left Layout" aria-pressed="false">
+        RTL
+      </button>
+    </div>
+
     <!-- ==================== AUTHENTICATION: CENTERED SIGN UP CARD ==================== -->
     <section class="auth-centered-layout" aria-labelledby="signup-heading">
       <a href="index.html" class="brand-logo" aria-label="BAIZE Cue Club Home">
@@ -93,9 +102,9 @@
             </div>
             <div class="form-group">
               <label for="su-password" class="form-label">Create Passkey *</label>
-              <div style="display:flex;gap:8px;">
+              <div class="password-input-wrap">
                 <input type="password" id="su-password" class="form-control" placeholder="Min. 8 characters" required data-error-msg="Please create a passkey.">
-                <button type="button" class="icon-toggle" data-toggle-password="su-password" aria-label="Show password">
+                <button type="button" class="password-toggle-inline" data-toggle-password="su-password" aria-label="Show password">
                   <i data-lucide="eye" data-size="18"></i>
                 </button>
               </div>

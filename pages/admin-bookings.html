@@ -48,92 +48,6 @@
   <!-- WCAG 2.1 AA Skip to Main Content -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ==================== GLOBAL HEADER & STICKY NAVIGATION ==================== -->
-  <header class="site-header" role="banner">
-    <div class="container header-inner">
-      <!-- Brand Identity (Keep in one place for easy replacement) -->
-      <!-- TODO: customise club brand name & monogram here -->
-      <a href="index.html" class="brand-logo" aria-label="BAIZE Cue Club Home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4"/><path d="M20 20 4 4"/><polygon points="12 2 15 6 9 6"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></svg>
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">BAIZE</span>
-          <span class="brand-sub">Cue Club</span>
-        </span>
-      </a>
-
-      <!-- Primary Desktop Navigation -->
-      <nav class="primary-nav" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li class="nav-item">
-            <a href="index.html" class="nav-link" aria-haspopup="true">
-              <span>Home</span>
-              <i data-lucide="chevron-down" data-size="15"></i>
-            </a>
-            <ul class="nav-dropdown" aria-label="Home Variations">
-              <li><a href="index.html" class="dropdown-link"><span>Home 1 — Cinematic Night</span></a></li>
-              <li><a href="home-2.html" class="dropdown-link"><span>Home 2 — Editorial Split</span></a></li>
-            </ul>
-          </li>
-          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-          <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
-          <li class="nav-item"><a href="tournaments.html" class="nav-link">Tournaments</a></li>
-          <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
-          <li class="nav-item"><a href="pricing.html" class="nav-link">Pricing</a></li>
-          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-          <li class="nav-item"><a href="book-now.html" class="nav-link">Book Now</a></li>
-        </ul>
-      </nav>
-
-      <!-- Header Controls: Theme Toggle, RTL Toggle, Auth Buttons, Hamburger -->
-      <div class="header-actions">
-        <button type="button" class="icon-toggle" data-theme-toggle aria-label="Toggle Dark or Light Mode">
-          <i data-lucide="sun" data-size="18"></i>
-        </button>
-        <button type="button" class="icon-toggle" data-rtl-toggle aria-label="Toggle Right-to-Left Layout" aria-pressed="false">
-          RTL
-        </button>
-        <div class="header-cta-group">
-          <a href="login.html" class="btn btn-ghost">Login</a>
-          <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
-        </div>
-        <button type="button" class="icon-toggle menu-toggle" data-drawer-open aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobile-drawer">
-          <i data-lucide="menu" data-size="22"></i>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- Mobile & Tablet Off-Canvas Navigation Drawer -->
-  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
-  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation">
-    <div style="display:flex;align-items:center;justify-content:space-between;">
-      <span class="brand-name" style="font-family:var(--font-display);font-size:1.25rem;">BAIZE</span>
-      <button type="button" class="icon-toggle" data-drawer-close aria-label="Close Navigation Menu">
-        <i data-lucide="x" data-size="20"></i>
-      </button>
-    </div>
-    <nav aria-label="Mobile Menu Links">
-      <ul class="mobile-nav-list">
-        <li><a href="index.html" class="mobile-nav-link">Home 1 — Cinematic Club Night</a></li>
-        <li><a href="home-2.html" class="mobile-nav-link">Home 2 — Editorial Split Club</a></li>
-        <li><a href="about.html" class="mobile-nav-link">About</a></li>
-        <li><a href="services.html" class="mobile-nav-link">Services</a></li>
-        <li><a href="tournaments.html" class="mobile-nav-link">Tournaments</a></li>
-        <li><a href="gallery.html" class="mobile-nav-link">Gallery</a></li>
-        <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
-        <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
-        <li><a href="book-now.html" class="mobile-nav-link">Book Now</a></li>
-        <li><a href="blog.html" class="mobile-nav-link">Club Journal (Blog)</a></li>
-        <li><a href="dashboard.html" class="mobile-nav-link">Member Dashboard</a></li>
-      </ul>
-    </nav>
-    <div class="btn-group">
-      <a href="login.html" class="btn btn-ghost">Login</a>
-      <a href="signup.html" class="btn btn-primary">Join the Club</a>
-    </div>
-  </aside>
 
   <main id="main-content">
     <div class="dashboard-shell">
@@ -142,9 +56,6 @@
         <div>
           <div style="display:flex;align-items:center;justify-content:space-between;margin-block-end:var(--space-3);">
             <span class="badge-sport">ADMIN PORTAL</span>
-            <button type="button" id="sidebar-collapse-btn" class="icon-toggle" aria-label="Collapse or Expand Sidebar">
-              <i data-lucide="Sliders" data-size="16"></i>
-            </button>
           </div>
           <nav aria-label="Dashboard Menu">
             <ul class="dash-nav-list">
@@ -160,7 +71,7 @@
           </nav>
         </div>
         <div>
-          <a href="login.html" class="dash-nav-link" style="color:var(--status-occupied);">
+          <a href="index.html" class="dash-nav-link" style="color:var(--status-occupied);">
             <i data-lucide="log-out" data-size="18"></i> <span>Sign Out</span>
           </a>
         </div>
@@ -176,6 +87,12 @@
             <p class="sub-text" style="font-size:0.9rem;">Approve walk-in holds, trigger canopy lighting, and settle table tabs.</p>
           </div>
           <div style="display:flex;align-items:center;gap:var(--space-1-5);">
+            <button type="button" class="icon-toggle" data-theme-toggle aria-label="Toggle Dark or Light Mode">
+              <i data-lucide="sun" data-size="18"></i>
+            </button>
+            <button type="button" class="icon-toggle" data-rtl-toggle aria-label="Toggle Right-to-Left Layout" aria-pressed="false">
+              RTL
+            </button>
             <a href="dashboard-messages.html" class="icon-toggle" aria-label="Notifications">
               <i data-lucide="bell" data-size="18"></i>
             </a>
@@ -232,80 +149,8 @@
     </div>
   </main>
 
-  <!-- ==================== GLOBAL FOOTER ==================== -->
-  <footer class="site-footer" role="contentinfo">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <a href="index.html" class="brand-logo">
-            <span class="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20 20 4"/><path d="M20 20 4 4"/><polygon points="12 2 15 6 9 6"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/></svg>
-            </span>
-            <span class="brand-text">
-              <span class="brand-name">BAIZE</span>
-              <span class="brand-sub">Cue Club</span>
-            </span>
-          </a>
-          <p class="sub-text" style="font-size:0.92rem;">
-            Mumbai&rsquo;s premier private cue sanctuary featuring 12 thermostatically heated championship tables, WPBSA coaching, and artisanal speakeasy hospitality.
-          </p>
-          <div class="live-availability-chip">
-            <span class="live-dot" aria-hidden="true"></span>
-            <span data-live-tables>7 of 12 Tables Free Now</span>
-          </div>
-        </div>
 
-        <div class="footer-col">
-          <h2 class="footer-title">Club Navigation</h2>
-          <ul class="footer-links">
-            <li><a href="index.html">Home 1 — Cinematic Night</a></li>
-            <li><a href="home-2.html">Home 2 — Editorial Split</a></li>
-            <li><a href="book-now.html">Reserve a Table</a></li>
-            <li><a href="services.html">Tables &amp; Pro-Shop</a></li>
-            <li><a href="pricing.html">Rates &amp; Memberships</a></li>
-            <li><a href="tournaments.html">Tournaments &amp; Brackets</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h2 class="footer-title">Members &amp; Editorial</h2>
-          <ul class="footer-links">
-            <li><a href="dashboard.html">Member Portal Dashboard</a></li>
-            <li><a href="admin-dashboard.html">Floor Admin Console</a></li>
-            <li><a href="gallery.html">Club Photo Archive</a></li>
-            <li><a href="blog.html">The Baize Journal (Blog)</a></li>
-            <li><a href="coming-soon.html">Bandra West Wing (New)</a></li>
-            <li><a href="about.html">Heritage &amp; Craftsmanship</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h2 class="footer-title">Sanctuary Location</h2>
-          <p style="font-size:0.92rem;color:var(--text-secondary);">
-            Level 3, Neville Heritage House, Ballard Estate, Fort, Mumbai 400001, Maharashtra
-          </p>
-          <p style="font-family:var(--font-sport);color:var(--text-brass);font-size:0.95rem;">
-            Concierge: +91 22 4982 1147
-          </p>
-          <ul class="footer-links">
-            <li><a href="contact.html">Directions &amp; Valet Guide</a></li>
-            <li><a href="terms.html">Club Rules &amp; Terms</a></li>
-            <li><a href="privacy.html">Privacy Policy</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; 2026 BAIZE Cue Club Pvt. Ltd. All rights reserved.</p>
-        <p>Crafted to WPBSA Championship Specifications &bull; WCAG 2.1 AA Accessible</p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Sticky Mobile Booking Bar & Back-to-Top Button -->
-  <div class="mobile-sticky-bar">
-    <a href="book-now.html" class="btn btn-primary">Book a Table Now</a>
-  </div>
+  <!-- Back-to-Top Button -->
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
     <i data-lucide="arrow-up" data-size="20"></i>
   </button>

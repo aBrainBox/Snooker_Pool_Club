@@ -135,8 +135,16 @@
     </div>
     <nav aria-label="Mobile Menu Links">
       <ul class="mobile-nav-list">
-        <li><a href="index.html" class="mobile-nav-link">Home 1 — Cinematic Club Night</a></li>
-        <li><a href="home-2.html" class="mobile-nav-link active" aria-current="page">Home 2 — Editorial Split Club</a></li>
+        <li class="mobile-nav-group">
+          <button type="button" class="mobile-nav-link mobile-dropdown-toggle active" data-mobile-dropdown aria-expanded="false">
+            <span>Home</span>
+            <i data-lucide="chevron-down" data-size="16"></i>
+          </button>
+          <ul class="mobile-nav-dropdown" aria-label="Home Variations">
+            <li><a href="index.html" class="mobile-dropdown-link">Home 1 — Cinematic Night</a></li>
+            <li><a href="home-2.html" class="mobile-dropdown-link active" aria-current="page">Home 2 — Editorial Split</a></li>
+          </ul>
+        </li>
         <li><a href="about.html" class="mobile-nav-link">About</a></li>
         <li><a href="services.html" class="mobile-nav-link">Services</a></li>
         <li><a href="tournaments.html" class="mobile-nav-link">Tournaments</a></li>
@@ -144,13 +152,11 @@
         <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
         <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
         <li><a href="book-now.html" class="mobile-nav-link">Book Now</a></li>
-        <li><a href="blog.html" class="mobile-nav-link">Club Journal (Blog)</a></li>
-        <li><a href="dashboard.html" class="mobile-nav-link">Member Dashboard</a></li>
       </ul>
     </nav>
     <div class="btn-group">
       <a href="login.html" class="btn btn-ghost">Login</a>
-      <a href="signup.html" class="btn btn-primary">Join the Club</a>
+      <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
     </div>
   </aside>
 
@@ -486,7 +492,7 @@
         <div class="grid-3">
           <article class="club-card" data-tilt>
             <div class="card-media">
-              <img src="../assets/images/home/home2-private-event-lounge.webp" alt="Private corporate snooker tournament evening in the East Wing Salon" width="800" height="540" loading="lazy">
+              <img src="../assets/images/gallery/gallery-03-velvet-lounge.webp" alt="Private corporate snooker tournament match in the East Wing Salon" width="800" height="540" loading="lazy">
             </div>
             <div class="card-body">
               <span class="card-tag">Up to 45 Guests &bull; ₹48,000</span>
@@ -499,7 +505,9 @@
           </article>
 
           <article class="club-card" data-tilt>
-            <div class="card-icon"><i data-lucide="crown" data-size="24"></i></div>
+            <div class="card-media">
+              <img src="../assets/images/home/coming-soon-bandra-salon.webp" alt="Sovereign Salon VIP lounge seating with artisanal refreshments" width="800" height="540" loading="lazy">
+            </div>
             <div class="card-body">
               <span class="card-tag">Up to 14 Guests &bull; ₹18,500</span>
               <h3 class="card-title">Sovereign Salon Soir&eacute;e</h3>
@@ -511,7 +519,9 @@
           </article>
 
           <article class="club-card" data-tilt>
-            <div class="card-icon"><i data-lucide="award" data-size="24"></i></div>
+            <div class="card-media">
+              <img src="../assets/images/tables/banner-services-hall.webp" alt="Full 12-table illuminated snooker sanctuary floor prepared for private buyout" width="800" height="540" loading="lazy">
+            </div>
             <div class="card-body">
               <span class="card-tag">Full 12-Table Floor &bull; ₹1,25,000</span>
               <h3 class="card-title">Full Sanctuary Buyout</h3>
@@ -709,10 +719,7 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile Booking Bar & Back-to-Top Button -->
-  <div class="mobile-sticky-bar">
-    <a href="book-now.html" class="btn btn-primary">Book a Table Now</a>
-  </div>
+  <!-- Back-to-Top Button -->
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
     <i data-lucide="arrow-up" data-size="20"></i>
   </button>

@@ -116,8 +116,16 @@
     </div>
     <nav aria-label="Mobile Menu Links">
       <ul class="mobile-nav-list">
-        <li><a href="index.html" class="mobile-nav-link">Home 1 — Cinematic Club Night</a></li>
-        <li><a href="home-2.html" class="mobile-nav-link">Home 2 — Editorial Split Club</a></li>
+        <li class="mobile-nav-group">
+          <button type="button" class="mobile-nav-link mobile-dropdown-toggle" data-mobile-dropdown aria-expanded="false">
+            <span>Home</span>
+            <i data-lucide="chevron-down" data-size="16"></i>
+          </button>
+          <ul class="mobile-nav-dropdown" aria-label="Home Variations">
+            <li><a href="index.html" class="mobile-dropdown-link">Home 1 — Cinematic Night</a></li>
+            <li><a href="home-2.html" class="mobile-dropdown-link">Home 2 — Editorial Split</a></li>
+          </ul>
+        </li>
         <li><a href="about.html" class="mobile-nav-link">About</a></li>
         <li><a href="services.html" class="mobile-nav-link">Services</a></li>
         <li><a href="tournaments.html" class="mobile-nav-link">Tournaments</a></li>
@@ -125,13 +133,11 @@
         <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
         <li><a href="contact.html" class="mobile-nav-link active" aria-current="page">Contact</a></li>
         <li><a href="book-now.html" class="mobile-nav-link">Book Now</a></li>
-        <li><a href="blog.html" class="mobile-nav-link">Club Journal (Blog)</a></li>
-        <li><a href="dashboard.html" class="mobile-nav-link">Member Dashboard</a></li>
       </ul>
     </nav>
     <div class="btn-group">
       <a href="login.html" class="btn btn-ghost">Login</a>
-      <a href="signup.html" class="btn btn-primary">Join the Club</a>
+      <a href="dashboard.html" class="btn btn-primary">Dashboard</a>
     </div>
   </aside>
 
@@ -235,10 +241,14 @@
             <div class="card-body">
               <span class="card-tag">Arrival &amp; Valet Guide</span>
               <h3 class="card-title">Map &amp; Parking Instructions</h3>
-              <!-- TODO: Google Maps API Placeholder — Insert Google Maps JS SDK key and mount container below -->
-              <div id="google-maps-placeholder" style="width:100%;padding:var(--space-4);border-radius:var(--radius-md);border:1px solid var(--brass-500);background:var(--bg-baize-gradient);margin-block:var(--space-2);">
-                <p style="font-family:var(--font-sport);color:var(--text-brass);letter-spacing:0.1em;">[ INTERACTIVE MAP VIEW &bull; 18.9362&deg; N, 72.8381&deg; E ]</p>
-                <p style="font-size:0.88rem;color:var(--text-secondary);margin-block-start:6px;">Neville Heritage House, Beside Grand Hotel, Ballard Estate, Mumbai 400001</p>
+              <div class="contact-map-frame">
+                <iframe
+                  title="BAIZE Cue Club — Ballard Estate, Mumbai Map"
+                  src="https://maps.google.com/maps?q=18.9362,72.8381&amp;z=16&amp;output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen>
+                </iframe>
               </div>
               <ul class="card-list">
                 <li><strong>By Car / Valet:</strong> Pull into the Neville House stone porte-coch&egrave;re; our uniformed valet team operates covered basement bays with 22kW EV chargers.</li>
@@ -246,7 +256,33 @@
                 <li><strong>Private Lift Access:</strong> Take the brass heritage elevator in the North Lobby directly to Level 3.</li>
               </ul>
             </div>
+            <div class="card-actions">
+              <a href="https://maps.google.com/?q=18.9362,72.8381" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Open in Google Maps</a>
+            </div>
           </article>
+        </div>
+
+        <!-- Social Channels Strip -->
+        <div class="social-connect-bar" aria-label="Club Social Channels">
+          <span class="card-tag" style="margin-block-end:0;">Follow the Sanctuary</span>
+          <p class="card-text" style="max-width:48ch;">Match highlights, tournament draws, and late-night cue sessions from Ballard Estate.</p>
+          <div class="social-links">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="BAIZE Cue Club on Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="BAIZE Cue Club on Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="BAIZE Cue Club on YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="BAIZE Cue Club on X" title="X">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16"/><path d="M20 4L4 20"/></svg>
+            </a>
+            <a href="https://wa.me/919820111470" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp Concierge" title="WhatsApp Concierge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -322,10 +358,7 @@
     </div>
   </footer>
 
-  <!-- Sticky Mobile Booking Bar & Back-to-Top Button -->
-  <div class="mobile-sticky-bar">
-    <a href="book-now.html" class="btn btn-primary">Book a Table Now</a>
-  </div>
+  <!-- Back-to-Top Button -->
   <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top">
     <i data-lucide="arrow-up" data-size="20"></i>
   </button>

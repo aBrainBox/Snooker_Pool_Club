@@ -6,7 +6,9 @@
    - All colours mapped via CSS variables with WCAG 2.1 AA contrast compliance.
    ========================================================================== */
 
+:root,
 [data-theme="dark"] {
+  color-scheme: dark;
   --baize-900: #04140D;
   --baize-700: #0B3B26;
   --baize-500: #14764A;
@@ -18,7 +20,17 @@
   --neon-accent: #2DFFA0;
 }
 
+:root:not([data-theme="light"]) input[type="date"]::-webkit-calendar-picker-indicator,
+:root:not([data-theme="light"]) input[type="time"]::-webkit-calendar-picker-indicator,
+[data-theme="dark"] input[type="date"]::-webkit-calendar-picker-indicator,
+[data-theme="dark"] input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+  cursor: pointer;
+}
+
 [data-theme="light"] {
+  color-scheme: light;
   /* Section 3 Light Mode Palette Tokens ("Ivory and Baize") */
   --baize-900: #E9F2EC;
   --baize-700: #BFD9C9;
