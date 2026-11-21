@@ -2021,6 +2021,16 @@ h4 {
   gap: var(--space-3);
 }
 
+@media (min-width: 1024px) {
+  .dashboard-sidebar {
+    position: sticky;
+    top: 0;
+    inset-block-start: 0;
+    height: 100vh;
+    overflow-y: auto;
+  }
+}
+
 .dash-navbar-actions {
   display: flex;
   align-items: center;
